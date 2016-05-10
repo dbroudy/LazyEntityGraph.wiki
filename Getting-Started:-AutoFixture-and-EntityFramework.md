@@ -16,8 +16,10 @@ Using an EDMX file:
 var customization = new LazyEntityGraphCustomization(
     ModelMetadataGenerator.LoadFromEdmxContext<BlogContext>("Blog"))
 ```
-### 3. Add the customization to your Fixture:
+### 3. Add the customization to our Fixture:
 
 ```CSharp
 fixture.Customize(customization)
 ```
+
+### 4. Generate some objects!
