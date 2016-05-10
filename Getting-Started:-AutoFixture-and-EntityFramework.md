@@ -7,12 +7,14 @@ For integration with AutoFixture, grab the LazyEntityGraph.AutoFixture package. 
 Using a Code First DbContext (nb: Code-First contexts must have a constructor which calls `base(nameOrConnectionString)`):
 
 ```CSharp
-var customization = new LazyEntityGraphCustomization(ModelMetadataGenerator.LoadFromCodeFirstContext(str => new BlogContext(str), true))
+var customization = new LazyEntityGraphCustomization(
+    ModelMetadataGenerator.LoadFromCodeFirstContext(str => new BlogContext(str), true))
 ```
 
 Using an EDMX file:
 ```CSharp
-var customization = new LazyEntityGraphCustomization(ModelMetadataGenerator.LoadFromEdmxContext<BlogContext>("Blog"))
+var customization = new LazyEntityGraphCustomization(
+    ModelMetadataGenerator.LoadFromEdmxContext<BlogContext>("Blog"))
 ```
 ### 3. Add the customization to your Fixture:
 
