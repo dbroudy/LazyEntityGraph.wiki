@@ -8,18 +8,22 @@ Using a Code First DbContext (nb: Code-First contexts must have a constructor wh
 
 ```CSharp
 var customization = new LazyEntityGraphCustomization(
-    ModelMetadataGenerator.LoadFromCodeFirstContext(str => new BlogContext(str), true))
+    ModelMetadataGenerator.LoadFromCodeFirstContext(str => new BlogContext(str), true));
 ```
 
 Using an EDMX file:
 ```CSharp
 var customization = new LazyEntityGraphCustomization(
-    ModelMetadataGenerator.LoadFromEdmxContext<BlogContext>("Blog"))
+    ModelMetadataGenerator.LoadFromEdmxContext<BlogContext>("Blog"));
 ```
 ### 3. Add the customization to our Fixture:
 
 ```CSharp
-fixture.Customize(customization)
+fixture.Customize(customization);
 ```
 
 ### 4. Generate some objects!
+
+```CSharp
+fixture.Create<Post>();
+```
