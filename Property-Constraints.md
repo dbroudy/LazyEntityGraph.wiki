@@ -6,5 +6,7 @@ Constraints obey the Single Responsibility Principle, and as such are one-way. F
 
 ### Constraint types
 
-- `OneToOnePropertyConstraint` [(source)](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.Core/Constraints/OneToOnePropertyConstraint.cs): Sets the inverse one-to-one relationship (e.g. when setting `foo.Bar = bar`, ensures that `bar.Foo` is set to `foo`)
-- `OneToManyPropertyConstraint` [(source)](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.Core/Constraints/OneToManyPropertyConstraint.cs): Sets the inverse many-to-one relationship when the collection is set or modified (e.g. when setting `foo.Bars.Add(bar)`, ensures that `bar.Foo` is set to `foo`)
+- `OneToOnePropertyConstraint` [(source)](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.Core/Constraints/OneToOnePropertyConstraint.cs): Enforces the inverse one-to-one relationship (if `foo.Bar == bar` then `bar.Foo == foo`)
+- `OneToManyPropertyConstraint` [(source)](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.Core/Constraints/OneToManyPropertyConstraint.cs): Enforces the inverse many-to-one relationship of a collection property (if `foo.Bars.Contains(bar)` then `bar.Foo == bar`)
+- `ManyToOnePropertyConstraint [(source)](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.Core/Constraints/ManyToOnePropertyConstraint.cs): Enforces the inverse one-to-many relationship (if `foo.Bar == bar` then `bar.Foos.Contains(foo)`)
+- `ManyToManyPropertyConstraint [(source)](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.Core/Constraints/ManyToManyPropertyConstraint.cs): Enforces the inverse many-to-many relationship (if `foo.Bar.Contains(bar)` then `bar.Foos.Contains(foo)`)
