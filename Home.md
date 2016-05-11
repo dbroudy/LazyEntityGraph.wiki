@@ -1,8 +1,8 @@
 This wiki contains documentation for using LazyEntityGraph. See the sidebar on the right for more in-depth coverage.
 
-# Getting Started
+# Quick Start
 
-Currently, this project only offers integration with [[AutoFixture]] and [[Entity Framework], so here's an example of how to get up and running with this setup.
+Currently, this project only offers integration with [[AutoFixture]] and [[Entity Framework]], so here's an example of how to get up and running with this setup.
 
 ### 1. Add project references
 For integration with AutoFixture, grab the LazyEntityGraph.AutoFixture package. We'll also need the LazyEntityGraph.EntityFramework package if we want to automatically wire up relationships between entities. You can install both of these via NuGet.
