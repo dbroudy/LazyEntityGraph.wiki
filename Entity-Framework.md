@@ -4,7 +4,7 @@ For each method, the `MetadataWorkspace` is retrieved using Entity Framework, an
 
 ### EDMX
 
-To generate metadata from an EDMX, call `ModelMetadataGenerator.LoadFromEdmxContext<TContext>(string contextName)` [(source)](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.EntityFramework/ModelMetadataGenerator.cs#L14). The `contextName` argument is the name of your EDMX model. You can find this in your connection strings; it should look something like `metadata=res://*/MyContextName.csdl|res://*/MyContextName.ssdl|res://*/MyContextName.msl`
+To generate metadata from an EDMX, call `ModelMetadataGenerator.LoadFromEdmxContext<TContext>(string contextName)` [(source)](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.EntityFramework/ModelMetadataGenerator.cs#L14). The `contextName` argument is the name of your EDMX model. You can find this in your connection strings; for example, if your connection string contains `metadata=res://*/MyContextName.csdl|res://*/MyContextName.ssdl|res://*/MyContextName.msl` then the context name is MyContextName.
 
 ### Code-First
 
