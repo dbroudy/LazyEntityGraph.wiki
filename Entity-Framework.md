@@ -10,7 +10,7 @@ The `contextName` argument is the name of your EDMX model. You can find this in 
 
 ### Code-First
 
-To generate metadata from a Code-First DbContext, call `LoadFromCodeFirstContext<TContext>(Func<string, TContext> createFromConnectionString, bool hardCache)` [(source)](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.EntityFramework/ModelMetadataGenerator.cs#L20).
+To generate metadata from a Code-First DbContext, call `ModelMetadataGenerator.LoadFromCodeFirstContext<TContext>(Func<string, TContext> createFromConnectionString, bool hardCache)` [(source)](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.EntityFramework/ModelMetadataGenerator.cs#L20).
 
 The function to be passed to this method must pass the input string to the DbContext's constructor, which should then call `base(string nameOrConnectionString)`. This is so that the DbContext can be instantiated without initializing a connection to the database. This method then uses Entity Framework's `EdmxWriter` to write the DbContext out to an in-memory XML stream, then processes the XML manually to generate the `MetadataWorkspace`.
 
