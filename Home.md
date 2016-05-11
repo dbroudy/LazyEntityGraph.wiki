@@ -1,3 +1,5 @@
+This wiki contains documentation for using LazyEntityGraph.
+
 # Getting Started
 
 Currently, this project only offers integration with [AutoFixture](/AutoFixture/AutoFixture) and [EntityFramework](/aspnet/EntityFramework), so here's an example of how to get up and running with this setup.
