@@ -1,0 +1,1 @@
+`IPropertyConstraint` [(source)](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.Core/Constraints/IPropertyConstraint.cs)
