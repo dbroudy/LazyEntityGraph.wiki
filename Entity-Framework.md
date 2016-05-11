@@ -1,0 +1,1 @@
+ModelMetadata can be generated automatically from a Code-First DbContext or an EDMX file.
