@@ -1,4 +1,4 @@
-The AutoFixture customization is called (unsurprisingly) LazyEntityGraphCustomization. It takes a single constructor parameter of type [ModelMetadata](ModelMetadata).
+The [AutoFixture](/AutoFixture/AutoFixture) customization is called (unsurprisingly) LazyEntityGraphCustomization. It takes a single constructor parameter of type [ModelMetadata](ModelMetadata).
 
 We have three ways to create a `ModelMetadata` object:
 
