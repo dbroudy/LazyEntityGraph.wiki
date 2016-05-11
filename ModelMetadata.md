@@ -1,1 +1,0 @@
-[ModelMetadata](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.Core/ModelMetadata.cs) is a parameter object class which encapsulates both the types of entities recognised by LazyEntityGraph, and any constraints which the library should adhere to.
