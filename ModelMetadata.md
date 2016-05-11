@@ -1,0 +1,6 @@
+[ModelMetadata](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.Core/ModelMetadata.cs) is a parameter object class which encapsulates both the types of entities recognised by LazyEntityGraph, and any constraints which the library should adhere to. It is passed to ProxyInstanceCreator as a constructor argument. It has two properties:
+
+- **EntityTypes**
+  - A list of types which are recognised as a part of the model.
+- **Constraints**
+  - A list of `IPropertyConstaint` instances which are applied to generated classes.
