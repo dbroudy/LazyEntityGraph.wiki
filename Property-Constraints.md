@@ -6,4 +6,4 @@ Constraints obey the Single Responsibility Principle, and as such are one-way. F
 
 ### Constraint types
 
-- `OneToOnePropertyConstraint` [(source)](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.Core/Constraints/OneToOnePropertyConstraint.cs): When the host property is set, this constraint enforces the inverse relationship (e.g. when setting `myFoo.Bar = myBar`, ensures that `myBar.Foo is set to myFoo`)
+- `OneToOnePropertyConstraint` [(source)](/alexfoxgill/LazyEntityGraph/blob/master/src/LazyEntityGraph.Core/Constraints/OneToOnePropertyConstraint.cs): When the host property is set, this constraint enforces the inverse relationship (e.g. when setting `foo.Bar = bar`, ensures that `bar.Foo` is set to `foo`)
