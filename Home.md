@@ -8,7 +8,7 @@ Currently, this project only offers integration with [[AutoFixture]] and [[Entit
 For integration with AutoFixture, grab the LazyEntityGraph.AutoFixture package. We'll also need the LazyEntityGraph.EntityFramework package if we want to automatically wire up relationships between entities. You can install both of these via NuGet.
 
 ### 2. Create AutoFixture customization
-Using a Code First DbContext (nb: Code-First contexts must have a constructor which calls `base(nameOrConnectionString)`):
+Using a Code First DbContext (nb: Code-First contexts must have a constructor with one string argument which calls `base(nameOrConnectionString)`):
 
 ```CSharp
 var customization = new LazyEntityGraphCustomization(
